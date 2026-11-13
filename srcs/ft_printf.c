@@ -6,7 +6,7 @@
 /*   By: annaoui <annaoui@learner.42.tech>         #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/11/12 23:12:13 by annaoui          #+#    #+#              */
-/*   Updated: 2026/11/13 00:09:46 by annaoui         ###   ########.fr        */
+/*   Updated: 2026/11/13 01:21:10 by annaoui         ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,12 +24,7 @@ int	ft_printf(char *str, ...)
 	{
 		if (str[i] == '%')
 		{
-			if (str[i + 1] == 'd' || str[i + 1] == 'i')
-				ft_putnbr_fd(va_arg(args, int), 1);
-			else if (str[i + 1] == 'c')
-				ft_putchar_fd(va_arg(args, int), 1);
-			else if (str[i + 1] == 's')
-				ft_putstr_fd(va_arg(args, char *), 1);
+			print_arg(str[i + 1], args);
 			i++;
 		}
 		else
