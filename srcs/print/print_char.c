@@ -1,29 +1,19 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                       :::      ::::::::    */
-/*   count_args.c                                      :+:      :+:    :+:    */
+/*   print_char.c                                      :+:      :+:    :+:    */
 /*                                                   +:+ +:+         +:+      */
 /*   By: annaoui <annaoui@learner.42.tech>         #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
-/*   Created: 2026/11/12 23:54:06 by annaoui          #+#    #+#              */
-/*   Updated: 2026/11/12 23:55:41 by annaoui         ###   ########.fr        */
+/*   Created: 2026/11/17 03:04:40 by annaoui          #+#    #+#              */
+/*   Updated: 2026/11/17 03:14:51 by annaoui         ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "ft_printf.h"
 
-int	count_args(char *str)
+int	print_char(char c)
 {
-	int	i;
-	int	c;
-
-	i = 0;
-	c = 0;
-	while (str[i])
-	{
-		if (str[i] == '%')
-			c++;
-		i++;
-	}
-	return (c);
+	ft_putchar_fd(c, 1);
+	return (1);
 }

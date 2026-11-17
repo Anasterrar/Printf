@@ -1,23 +1,19 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                       :::      ::::::::    */
-/*   print_arg.c                                       :+:      :+:    :+:    */
+/*   print_string.c                                    :+:      :+:    :+:    */
 /*                                                   +:+ +:+         +:+      */
 /*   By: annaoui <annaoui@learner.42.tech>         #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
-/*   Created: 2026/11/12 23:36:27 by annaoui          #+#    #+#              */
-/*   Updated: 2026/11/13 01:25:41 by annaoui         ###   ########.fr        */
+/*   Created: 2026/11/17 03:00:30 by annaoui          #+#    #+#              */
+/*   Updated: 2026/11/17 03:14:59 by annaoui         ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "ft_printf.h"
 
-void	print_arg(char type, va_list args)
+int	print_string(char *str)
 {
-	if (type == TYPE_INT || type == TYPE_INT2)
-		ft_putnbr_fd(va_arg(args, int), 1);
-	else if (type == TYPE_CHAR)
-		ft_putchar_fd(va_arg(args, int), 1);
-	else if (type == TYPE_STR)
-		ft_putstr_fd(va_arg(args, char *), 1);
+	ft_putstr_fd(str, 1);
+	return (ft_strlen(str));
 }

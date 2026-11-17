@@ -6,7 +6,7 @@
 /*   By: annaoui <annaoui@learner.42.tech>         #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/11/12 23:10:10 by annaoui          #+#    #+#              */
-/*   Updated: 2026/11/13 01:22:40 by annaoui         ###   ########.fr        */
+/*   Updated: 2026/11/17 23:52:21 by annaoui         ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,13 +15,12 @@
 #include <stdarg.h>
 #include "libft.h"
 
-#define TYPE_INT 'd'
-#define TYPE_INT2 'i'
-#define TYPE_CHAR 'c'
-#define TYPE_STR 's'
-
-int	ft_printf(char *str, ...);
-
-void	print_arg(char type, va_list args);
-//int		identify_type(char *str, int index);
-int	count_args(char *str);
+int		ft_printf(char *str, ...);
+int		print_arg(char type, va_list args);
+char	*ft_convert_base(char *nbr, char *base_from, char *base_to);
+int		print_number(int number);
+int		print_string(char *str);
+int		print_char(char c);
+int		print_pointer(unsigned long addr);
+int		print_hexadecimal(unsigned int up, unsigned int n);
+int		print_unsigned_int(unsigned int n);

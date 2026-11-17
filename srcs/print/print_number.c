@@ -1,25 +1,27 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                       :::      ::::::::    */
-/*   indentify_type.c                                  :+:      :+:    :+:    */
+/*   print_number.c                                    :+:      :+:    :+:    */
 /*                                                   +:+ +:+         +:+      */
 /*   By: annaoui <annaoui@learner.42.tech>         #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
-/*   Created: 2026/11/12 23:45:33 by annaoui          #+#    #+#              */
-/*   Updated: 2026/11/13 00:09:04 by annaoui         ###   ########.fr        */
+/*   Created: 2026/11/17 02:45:05 by annaoui          #+#    #+#              */
+/*   Updated: 2026/11/17 02:52:52 by annaoui         ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
-/*
 #include "ft_printf.h"
 
-int	identify_type(char *str, int index)
+int	print_number(int number)
 {
-if (str[i + 1] == 'd')
-return (TYPE_INT);
-if (str[i + 1] == 'c')
-return (TYPE_CHAR);
-if (str[i + 1] == 's')
-return (TYPE_STR);
+	int	count;
+
+	ft_putnbr_fd(number, 1);
+	count = 1;
+	while (number / 10 > 0)
+	{
+		number /= 10;
+		count++;
+	}
+	return (count);
 }
-*/
