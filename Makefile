@@ -7,12 +7,18 @@ CFLAGS = -Wall -Wextra -Werror
 
 CC = gcc
 
-INCLUDES = -Iincludes -I ./lib/libft.a
+INCLUDES = -Iincludes
 
 ################################
 ########### SOURCES ############
 
-SRCS = main.c
+SRCS =	srcs/ft_printf.c \
+		srcs/print/print_char.c \
+		srcs/print/print_hexadecimal.c \
+		srcs/print/print_number.c \
+		srcs/print/print_pointer.c \
+		srcs/print/print_string.c \
+		srcs/print/print_unsigned_int.c
 
 OBJ = ${SRCS:.c=.o}
 

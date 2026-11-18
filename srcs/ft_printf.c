@@ -6,7 +6,7 @@
 /*   By: annaoui <annaoui@learner.42.tech>         #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/11/12 23:12:13 by annaoui          #+#    #+#              */
-/*   Updated: 2026/11/18 00:29:47 by annaoui         ###   ########.fr        */
+/*   Updated: 2026/11/18 01:27:24 by annaoui         ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -37,6 +37,8 @@ static int	print_arg(char type, va_list args)
 		return (print_hexadecimal(1, va_arg(args, unsigned int)));
 	else if (type == 'u')
 		return (print_unsigned_int(va_arg(args, unsigned int)));
+	else
+		return (0);
 }
 
 int	ft_printf(char *str, ...)

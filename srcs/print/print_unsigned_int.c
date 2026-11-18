@@ -6,7 +6,7 @@
 /*   By: annaoui <annaoui@learner.42.tech>         #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/11/17 23:33:02 by annaoui          #+#    #+#              */
-/*   Updated: 2026/11/17 23:57:17 by annaoui         ###   ########.fr        */
+/*   Updated: 2026/11/18 01:28:04 by annaoui         ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,7 +29,7 @@ static void	put_unsigned_nbr(unsigned int n)
 		put_unsigned_nbr(n / 10);
 		put_unsigned_nbr(n % 10);
 	}
-	else if (n >= 0 && n <= 9)
+	else if (n <= 9)
 		ft_putchar_fd(n + '0', 1);
 }
 
