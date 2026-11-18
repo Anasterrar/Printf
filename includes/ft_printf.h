@@ -6,7 +6,7 @@
 /*   By: annaoui <annaoui@learner.42.tech>         #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/11/12 23:10:10 by annaoui          #+#    #+#              */
-/*   Updated: 2026/11/18 00:29:40 by annaoui         ###   ########.fr        */
+/*   Updated: 2026/11/18 01:41:04 by annaoui         ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,4 +15,4 @@
 #include <stdarg.h>
 #include "libft.h"
 
-int	ft_printf(char *str, ...);
+int	ft_printf(const char *str, ...);

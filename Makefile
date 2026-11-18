@@ -31,8 +31,8 @@ all : ${NAME}
 	$(CC) $(CFLAGS) ${INCLUDES} -c $< -o $@
 
 ${NAME}: ${OBJ}
-	ar rc $(NAME) $(OBJ) 
-	ranlib $(NAME)
+	cp lib/libft.a ${NAME}
+	ar rcs ${NAME} ${OBJ}
 
 clean:
 	rm -f ${OBJ}

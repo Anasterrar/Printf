@@ -6,7 +6,7 @@
 /*   By: annaoui <annaoui@learner.42.tech>         #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/11/12 23:12:13 by annaoui          #+#    #+#              */
-/*   Updated: 2026/11/18 01:27:24 by annaoui         ###   ########.fr        */
+/*   Updated: 2026/11/18 01:40:57 by annaoui         ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -41,7 +41,7 @@ static int	print_arg(char type, va_list args)
 		return (0);
 }
 
-int	ft_printf(char *str, ...)
+int	ft_printf(const char *str, ...)
 {
 	va_list	args;
 	int		i;
