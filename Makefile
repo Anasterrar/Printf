@@ -9,6 +9,7 @@ CC = gcc
 
 INCLUDES = -Iincludes
 
+LIBFT = lib/libft.a
 ################################
 ########### SOURCES ############
 
@@ -31,7 +32,7 @@ all : ${NAME}
 	$(CC) $(CFLAGS) ${INCLUDES} -c $< -o $@
 
 ${NAME}: ${OBJ}
-	cp lib/libft.a ${NAME}
+	cp ${LIBFT} ${NAME}
 	ar rcs ${NAME} ${OBJ}
 
 clean:
