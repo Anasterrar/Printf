@@ -6,7 +6,7 @@
 /*   By: annaoui <annaoui@learner.42.tech>         #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/11/17 04:15:57 by annaoui          #+#    #+#              */
-/*   Updated: 2026/11/17 04:50:04 by annaoui         ###   ########.fr        */
+/*   Updated: 2026/11/18 00:28:48 by annaoui         ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -72,31 +72,3 @@ int	print_pointer(unsigned long addr)
 	free(hexa);
 	return (size);
 }
-/*
-
-void	*ft_print_memory(void *addr, unsigned int size)
-{
-int				i;
-unsigned char	*str;
-
-i = 0;
-str = (unsigned char *) addr;
-if (size == 0)
-return (addr);
-while (i < size)
-{
-if (i % 16 == 0)
-{
-print_addr((unsigned long) & ((char *) addr)[i]);
-write(1, " ", 1);
-ft_put_hexa_str(str, i, size);
-write(1, " ", 1);
-ft_putstr(str, i);
-write(1, "\n", 1);
-}
-i++;
-}
-return (addr);
-}
-
-*/

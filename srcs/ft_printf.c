@@ -6,13 +6,20 @@
 /*   By: annaoui <annaoui@learner.42.tech>         #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/11/12 23:12:13 by annaoui          #+#    #+#              */
-/*   Updated: 2026/11/17 23:53:57 by annaoui         ###   ########.fr        */
+/*   Updated: 2026/11/18 00:29:47 by annaoui         ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "ft_printf.h"
 
-int	print_arg(char type, va_list args)
+int	print_number(int number);
+int	print_string(char *str);
+int	print_char(char c);
+int	print_pointer(unsigned long addr);
+int	print_hexadecimal(unsigned int up, unsigned int n);
+int	print_unsigned_int(unsigned int n);
+
+static int	print_arg(char type, va_list args)
 {
 	if (type == '%')
 		return (print_char('%'));
